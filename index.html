@@ -1,0 +1,59 @@
+```html
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나를 소개합니다</title>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#38bdf8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Pretendard","Noto Sans KR",system-ui,sans-serif;
+      background: linear-gradient(135deg,#0b1022,#111827 45%,#0b1022);
+      color: var(--text); min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    }
+    .card {
+      width: min(720px,100%); background: rgba(17,24,39,.85); backdrop-filter: blur(6px);
+      border: 1px solid rgba(148,163,184,.2); border-radius: 20px; padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(28px,4vw,40px); }
+    .role { color: var(--accent); font-weight: 700; margin-bottom: 16px; }
+    p { line-height: 1.7; color: var(--muted); }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 22px; }
+    .chip { padding:8px 12px; border-radius:999px; border:1px solid rgba(148,163,184,.3); font-size:14px; }
+    .links a {
+      display:inline-block; text-decoration:none; color:#0b1022; background:var(--accent);
+      padding:10px 14px; border-radius:10px; font-weight:700; margin-right:10px;
+    }
+    .links a.secondary { background: transparent; color: var(--text); border:1px solid rgba(148,163,184,.35); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>안녕하세요, 홍길동입니다 👋</h1>
+    <div class="role">프론트엔드 개발자 · 문제 해결 좋아함</div>
+    <p>
+      사용자에게 편하고 빠른 웹 경험을 만드는 것을 좋아합니다.
+      React/TypeScript 기반의 제품 개발에 관심이 많고,
+      디자인 시스템과 성능 최적화를 꾸준히 공부하고 있어요.
+    </p>
+
+    <section class="chips">
+      <span class="chip">#JavaScript</span>
+      <span class="chip">#TypeScript</span>
+      <span class="chip">#React</span>
+      <span class="chip">#UI/UX</span>
+      <span class="chip">#성능최적화</span>
+    </section>
+
+    <div class="links">
+      <a href="mailto:you@example.com">이메일</a>
+      <a class="secondary" href="https://github.com/your-id" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="secondary" href="https://blog.example.com" target="_blank" rel="noreferrer">Blog</a>
+    </div>
+  </main>
+</body>
+</html>
+```
